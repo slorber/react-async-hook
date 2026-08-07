@@ -1,5 +1,6 @@
 import { useAsync, useAsyncAbortable } from '../src';
 import { renderHook } from '@testing-library/react-hooks';
+import { describe, expect, it, vi } from 'vitest';
 
 const sleep = (ms: number) => new Promise(resolve => setTimeout(resolve, ms));
 
