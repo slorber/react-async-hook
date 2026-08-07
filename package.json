@@ -27,19 +27,19 @@
     "use-promise"
   ],
   "engines": {
-    "node": ">=8",
-    "npm": ">=5"
+    "node": ">=20"
   },
   "main": "dist/index.js",
   "module": "dist/react-async-hook.esm.js",
   "typings": "dist/index.d.ts",
+  "types": "dist/index.d.ts",
   "files": [
     "dist"
   ],
   "scripts": {
     "start": "tsdx watch",
     "build": "tsdx build",
-    "test": "tsdx test --env=jsdom"
+    "test": "tsdx test"
   },
   "peerDependencies": {
     "react": ">=16.8"
@@ -69,17 +69,18 @@
     "@testing-library/jest-dom": "^4.1.2",
     "@testing-library/react": "^9.3.0",
     "@testing-library/react-hooks": "^3.1.0",
-    "@types/jest": "^24.0.12",
     "@types/react": "^16.9.9",
     "@types/react-dom": "^16.9.2",
+    "bunchee": "^7.0.0",
     "husky": "^2.2.0",
+    "jsdom": "^30.0.1",
     "prettier": "^1.17.0",
     "pretty-quick": "^1.10.0",
     "react": "^16.10.2",
     "react-dom": "^16.10.2",
     "react-test-renderer": "^16.10.2",
-    "tsdx": "^0.7.2",
-    "tslib": "^1.9.3",
-    "typescript": "^3.4.5"
+    "tsdx": "^2.0.0",
+    "typescript": "^6.0.2",
+    "vitest": "^4.1.10"
   }
 }
